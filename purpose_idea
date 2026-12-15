@@ -1,0 +1,92 @@
+# ExitSense AI
+### See the Risk. Find a Safer Route. Get Help.
+
+**iQOO Builders Cup – India Edition | Open Innovation**
+
+## Overview
+
+ExitSense AI is a smartphone-first emergency companion designed for crowded public environments such as college festivals, concerts, fairs, exhibitions and public gatherings.
+
+It combines on-device AI-based crowd awareness, venue-based exit navigation, voice-assisted SOS and an AI-assisted trusted-contact workflow into one mobile experience.
+
+**Our vision:** Turn an everyday smartphone into an intelligent personal safety companion.
+
+## The Problem
+
+In crowded public environments, people may face three major challenges:
+
+- **Crowd awareness:** Difficulty identifying congestion in the area immediately ahead.
+- **Exit navigation:** Uncertainty about nearby exits and alternative routes.
+- **Emergency communication:** Difficulty typing or communicating an emergency under stressful conditions.
+
+Existing navigation and emergency tools do not necessarily combine these capabilities into one simple, phone-first workflow.
+
+## Our Solution
+
+ExitSense AI connects three essential actions:
+
+1. **Recognise – CrowdSense:** Uses the smartphone camera and lightweight AI-based person detection to estimate crowd density in the visible camera frame.
+2. **Navigate – SafeRoute:** Uses a preloaded venue map and route graph to guide users towards an available mapped exit.
+3. **Communicate – VoiceGuard:** Enables voice or touch-based SOS with spoken feedback in Hindi or English.
+
+### Core Modules
+
+| Module | Function |
+|---|---|
+| CrowdSense | Camera-based visible crowd-density estimation |
+| SafeRoute | Venue mapping and alternate exit routing |
+| VoiceGuard | Voice/tap SOS and spoken assistance |
+| RescueVoice AI | AI-disclosed, consent-based trusted-contact communication |
+
+## Technology Stack (Proposed)
+
+- **Mobile:** Android, Kotlin
+- **AI / Computer Vision:** YOLO-family lightweight person detection
+- **On-device inference:** LiteRT / TensorFlow Lite
+- **Camera:** Android CameraX
+- **Navigation:** Graph-based routing, Dijkstra / A*
+- **Voice:** Android SpeechRecognizer and TextToSpeech
+- **Backend (optional):** Python, FastAPI
+- **Storage:** Local JSON / SQLite; optional PostgreSQL or Firebase for minimal metadata
+
+## Phone-First Innovation
+
+The smartphone is the primary sensing and interaction platform.
+
+- Camera for visual crowd awareness.
+- On-device compute for AI inference.
+- Microphone for voice-based SOS.
+- Speaker for spoken assistance.
+- Touchscreen for emergency controls and route guidance.
+- Location services where supported and sufficiently accurate.
+
+## Privacy and Responsible AI
+
+- No facial recognition.
+- Process camera frames on-device where practical.
+- Do not store raw video by default.
+- Use explicit permissions and user consent.
+- Do not represent crowd-density estimation as guaranteed danger detection.
+- RescueVoice AI must identify itself as AI and communicate only verified, authorised information.
+
+## Prototype Scope
+
+The initial prototype targets one demo venue and focuses on:
+
+- Live camera-based person detection.
+- Coarse crowd-density labels.
+- A sample venue map with two or more exits.
+- Manual current-zone selection.
+- Alternate route calculation.
+- Voice/tap SOS.
+- Simulated or consented RescueVoice AI demonstration.
+
+## Current Status
+
+This repository documents the proposed solution and technical implementation plan. Features will be marked as implemented only after integration and testing on a physical device.
+
+## Competition Alignment
+
+The project is designed around the iQOO Builders Cup emphasis on a working mobile solution, meaningful AI and phone integration, performance integrity, innovation and real-world feasibility.
+
+**ExitSense AI — Personal safety, powered by your smartphone.**
